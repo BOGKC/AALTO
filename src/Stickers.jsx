@@ -8,7 +8,8 @@ import React from 'react';
    ============================================================ */
 
 const P = {
-  accent: '#33ff7d', accentDark: '#0C6E38',
+  accent: '#33d17a', accentDark: '#1C7A47',
+  violet: '#9c52f2', violetDark: '#4E2585',
   blue: '#5C7FD6', blueDark: '#273F82',
   red: '#E0655A', redDark: '#8A2A20',
   purple: '#AB86E0', purpleDark: '#5F3F97',
@@ -161,7 +162,7 @@ const GLYPHS = {
   ),
   sparkle: (
     <g>
-      <path d="M24 4 L28 20 L44 24 L28 28 L24 44 L20 28 L4 24 L20 20 Z" fill={P.accent} stroke={P.accentDark} strokeWidth="1.5" strokeLinejoin="round" />
+      <path d="M24 4 L28 20 L44 24 L28 28 L24 44 L20 28 L4 24 L20 20 Z" fill={P.violet} stroke={P.violetDark} strokeWidth="1.5" strokeLinejoin="round" />
       <Gloss cx="20" cy="18" rx="3" ry="1.5" />
     </g>
   ),
@@ -201,7 +202,8 @@ function Face({ acc }) {
   );
 }
 
-export function Avatar({ index = 0, size = 40 }) {
+export function Avatar({ index = 0, size = 40, src }) {
+  if (src) return <img src={src} width={size} height={size} alt="" style={{ display: 'block', width: size, height: size, objectFit: 'cover' }} />;
   const a = AV[((index % AV.length) + AV.length) % AV.length];
   const accessory = () => {
     switch (index % AV.length) {
