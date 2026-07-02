@@ -21,6 +21,15 @@ npm run build    # production bundle to dist/
 npm run preview  # preview the build
 ```
 
+## Deploy to Vercel
+
+The repo includes `vercel.json` (Vite framework preset, SPA rewrites). Deploy either way:
+
+- **Dashboard:** import the repo at [vercel.com/new](https://vercel.com/new). Vercel auto-detects Vite — no config needed; build is `npm run build`, output is `dist/`.
+- **CLI:** `npm i -g vercel && vercel` (then `vercel --prod`).
+
+No environment variables are required — the Claude API key is entered client-side at runtime.
+
 ## Using the AI planner
 
 The plan generator calls the Claude API directly from your browser. Add your key

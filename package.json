@@ -4,6 +4,9 @@
   "version": "0.1.0",
   "description": "MENO — Finnish Summer Hangout Agent",
   "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
